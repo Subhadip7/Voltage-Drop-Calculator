@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWG Wire Size Chart | VoltageCalc</title>
+    <meta name="description"
+        content="Standard American Wire Gauge (AWG) size chart. View Circular Mils (CM) area and diameter for copper and aluminum conductors.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet"
+        media="print" onload="this.media='all'"><noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional"
+            rel="stylesheet">
+    </noscript>
+    <link rel="icon" type="image/png" href="images/favicon.png" sizes="48x48">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <a href="index.html" class="logo"><img src="images/logo-icon.webp" alt="Voltage Drop Calculator Logo"
+                    class="logo-icon"> Voltage Drop Calculator</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="formulas.html">Formulas</a></li>
+                    <li><a href="awg-chart.html" class="active">Wire Charts</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">☰</div>
+        </div>
+    </header>
+
+    <div class="container section">
+        <div class="breadcrumbs" style="margin-bottom: 20px; font-size: 0.9rem; color: var(--text-light);">
+            <a href="index.html" style="color: var(--text-light);">Home</a> <span style="margin: 0 5px;">&gt;</span>
+            <span style="color: var(--primary-color); font-weight: 600;">AWG Wire Chart</span>
+        </div>
+        <h1>AWG Wire Size Chart</h1>
+        <p style="margin-bottom: 30px; max-width: 800px;">Reference table for American Wire Gauge (AWG) sizes. The "Area
+            (CM)" column is crucial for voltage drop calculations. Larger Circular Mils indicate a thicker wire with
+            less resistance.</p>
+
+        <div class="promo-banner" style="margin-bottom: 30px;">
+            <div class="promo-content" style="display: flex; align-items: center; gap: 15px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    style="color: rgba(255,255,255,0.9);">
+                    <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                    <line x1="8" y1="6" x2="16" y2="6"></line>
+                    <line x1="16" y1="14" x2="16" y2="14"></line>
+                    <line x1="8" y1="14" x2="8" y2="14"></line>
+                    <line x1="12" y1="14" x2="12" y2="14"></line>
+                    <line x1="16" y1="18" x2="16" y2="18"></line>
+                    <line x1="8" y1="18" x2="8" y2="18"></line>
+                    <line x1="12" y1="18" x2="12" y2="18"></line>
+                </svg>
+                <p>Need to calculate Voltage Drop for these wires?</p>
+            </div>
+            <a href="index.html" class="promo-btn">Go to Calculator</a>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="filter-bar">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All Sizes</button>
+                <button class="filter-tab" data-filter="common">Common (14-10 AWG)</button>
+                <button class="filter-tab" data-filter="heavy">Heavy Duty (8 AWG+)</button>
+            </div>
+            <div class="search-wrapper">
+                <input type="text" id="wireSearch" placeholder="Search size (e.g., 12 AWG)..."
+                    aria-label="Search wire sizes">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </div>
+        </div>
+
+        <div class="calculator-card glass-panel allow-sticky"
+            style="margin: 0; width: 100%; max-width: 100%; padding: 0; overflow: visible;">
+            <div class="modern-table-container">
+                <table class="modern-table">
+                    <thead>
+                        <tr>
+                            <th>Wire Size (AWG/kcmil)</th>
+                            <th>Area (Circular Mils)</th>
+                            <th>Diameter (Inches)</th>
+                            <th>Ampacity (Amps) <span
+                                    title="Estimated ampacity for Copper at 75°C. See NEC Table 310.16 for details."
+                                    style="cursor: Help; font-size: 0.8em;">ⓘ</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>18 AWG</td>
+                            <td>1,620</td>
+                            <td>0.0403</td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td>16 AWG</td>
+                            <td>2,580</td>
+                            <td>0.0508</td>
+                            <td>18</td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td>14 AWG</td>
+                            <td>4,110</td>
+                            <td>0.0641</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>12 AWG</td>
+                            <td>6,530</td>
+                            <td>0.0808</td>
+                            <td>25</td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td>10 AWG</td>
+                            <td>10,380</td>
+                            <td>0.1019</td>
+                            <td>35</td>
+                        </tr>
+                        <tr>
+                            <td>8 AWG</td>
+                            <td>16,510</td>
+                            <td>0.1285</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>6 AWG</td>
+                            <td>26,240</td>
+                            <td>0.1840</td>
+                            <td>65</td>
+                        </tr>
+                        <tr>
+                            <td>4 AWG</td>
+                            <td>41,740</td>
+                            <td>0.2320</td>
+                            <td>85</td>
+                        </tr>
+                        <tr>
+                            <td>3 AWG</td>
+                            <td>52,620</td>
+                            <td>0.2600</td>
+                            <td>100</td>
+                        </tr>
+                        <tr>
+                            <td>2 AWG</td>
+                            <td>66,360</td>
+                            <td>0.2920</td>
+                            <td>115</td>
+                        </tr>
+                        <tr>
+                            <td>1 AWG</td>
+                            <td>83,690</td>
+                            <td>0.3320</td>
+                            <td>130</td>
+                        </tr>
+                        <tr>
+                            <td>1/0 AWG</td>
+                            <td>105,600</td>
+                            <td>0.3720</td>
+                            <td>150</td>
+                        </tr>
+                        <tr>
+                            <td>2/0 AWG</td>
+                            <td>133,100</td>
+                            <td>0.4180</td>
+                            <td>175</td>
+                        </tr>
+                        <tr>
+                            <td>3/0 AWG</td>
+                            <td>167,800</td>
+                            <td>0.4700</td>
+                            <td>200</td>
+                        </tr>
+                        <tr>
+                            <td>4/0 AWG</td>
+                            <td>211,600</td>
+                            <td>0.5280</td>
+                            <td>230</td>
+                        </tr>
+                        <tr>
+                            <td>250 kcmil</td>
+                            <td>250,000</td>
+                            <td>0.5750</td>
+                            <td>255</td>
+                        </tr>
+                        <tr>
+                            <td>300 kcmil</td>
+                            <td>300,000</td>
+                            <td>0.6300</td>
+                            <td>285</td>
+                        </tr>
+                        <tr>
+                            <td>350 kcmil</td>
+                            <td>350,000</td>
+                            <td>0.6810</td>
+                            <td>310</td>
+                        </tr>
+                        <tr>
+                            <td>500 kcmil</td>
+                            <td>500,000</td>
+                            <td>0.8130</td>
+                            <td>380</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="padding: 15px; font-size: 0.9rem; color: #666; background: #fafafa;">* Note: Ampacity values are
+                approximate and depend on insulation type (e.g., THHN, THWN-2) and ambient temperature. Consult NEC
+                Table 310.16 for precise values.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Voltage Drop Calculator</h3>
+                    <p>Free, professional-grade electrical calculators for electricians, engineers, and DIYers.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="formulas.html">Calculations Explained</a></li>
+                        <li><a href="awg-chart.html">Wire Size Chart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Voltage Drop Calculator. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/chart-filter.js"></script>
+</body>
+
+</html>

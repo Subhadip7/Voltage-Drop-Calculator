@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltage Drop Formulas & Theory | VoltageCalc</title>
+    <meta name="description"
+        content="Learn the formulas behind voltage drop calculations. Understand Single Phase vs Three Phase equations and NEC recommendations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet"
+        media="print" onload="this.media='all'"><noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=optional"
+            rel="stylesheet">
+    </noscript>
+    <link rel="icon" type="image/png" href="images/favicon.png" sizes="48x48">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <a href="index.html" class="logo"><img src="images/logo-icon.webp" alt="Voltage Drop Calculator Logo"
+                    class="logo-icon"> Voltage Drop Calculator</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="formulas.html" class="active">Formulas</a></li>
+                    <li><a href="awg-chart.html">Wire Charts</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">☰</div>
+        </div>
+    </header>
+
+    <div class="article-container">
+        <div class="breadcrumbs" style="margin-bottom: 2rem; font-size: 0.9rem; color: var(--text-muted);">
+            <a href="index.html" style="color: var(--text-muted); text-decoration: none;">Home</a> <span
+                style="margin: 0 5px;">&gt;</span>
+            <span style="color: var(--primary); font-weight: 600;">Formulas & Theory</span>
+        </div>
+
+        <article class="article-content">
+            <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: -0.02em;">Voltage
+                Drop Formulas & Theory</h1>
+            <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 2.5rem; line-height: 1.6;">
+                Understanding the mathematics behind voltage drop is crucial for designing safe and efficient electrical
+                systems. Below are the standard <strong>voltage drop calculations</strong> and formulas used by
+                electricians and engineers.
+            </p>
+
+            <!-- Promotional CTA Banner -->
+            <div class="promo-banner">
+                <div class="promo-content">
+                    <p>Don't want to do the math manually?<br>Use our precise Cable Calculator.</p>
+                </div>
+                <a href="index.html" class="promo-btn">Calculate Now</a>
+            </div>
+
+            <section>
+                <h2>The Basic Formulas</h2>
+
+                <!-- Single Phase Card -->
+                <div class="formula-card">
+                    <div class="formula-header">Single Phase Calculation</div>
+                    <div class="formula-body">
+                        <!-- LaTeX Style Math Display -->
+                        <div class="math-display">
+                            <div class="equation-row">
+                                <span class="var">V<sub>d</sub></span>
+                                <span class="operator">=</span>
+                                <div class="fraction">
+                                    <span class="numerator">2 &middot; K &middot; L &middot; I</span>
+                                    <span class="denominator">CM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="formula-footer">
+                        <p>Where:</p>
+                        <ul>
+                            <li><strong>V<sub>d</sub></strong> = Voltage Drop (Volts)</li>
+                            <li><strong>K</strong> = Direct Current Resistance (Ohms/kft). Typically 12.9 for Copper,
+                                21.2 for Aluminum.</li>
+                            <li><strong>L</strong> = Length of the conductor in feet (one-way distance).</li>
+                            <li><strong>I</strong> = Load Current in Amperes.</li>
+                            <li><strong>CM</strong> = Circular Mils (area) of the conductor.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Three Phase Card -->
+                <div class="formula-card">
+                    <div class="formula-header">Three Phase Calculation</div>
+                    <div class="formula-body">
+                        <!-- LaTeX Style Math Display -->
+                        <div class="math-display">
+                            <div class="equation-row">
+                                <span class="var">V<sub>d</sub></span>
+                                <span class="operator">=</span>
+                                <div class="fraction">
+                                    <span class="numerator">√3 &middot; K &middot; L &middot; I</span>
+                                    <span class="denominator">CM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="formula-footer">
+                        <p>Note:</p>
+                        <ul>
+                            <li>Alternating Current (AC) three-phase circuits use the square root of 3 (approximately
+                                1.732) instead of 2. This accounts for the phase angle difference between conductors.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </section>
+
+            <section>
+                <h2>How to Calculate Voltage Drop Across a Resistor</h2>
+                <p>For simple circuits or when dealing with specific components, you might need to know <strong>how to
+                        calculate voltage drop across a resistor</strong>. This is governed by the fundamental principle
+                    of Ohm's Law.</p>
+
+                <div class="formula-card">
+                    <div class="formula-header">Ohm's Law Calculation</div>
+                    <div class="formula-body">
+                        <div class="math-display">
+                            <div class="equation-row">
+                                <span class="var">V</span>
+                                <span class="operator">=</span>
+                                <span class="var">I</span>
+                                <span class="operator">&middot;</span>
+                                <span class="var">R</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="formula-footer">
+                        <p>Where:</p>
+                        <ul>
+                            <li><strong>V</strong> = Voltage Drop (Volts)</li>
+                            <li><strong>I</strong> = Current flowing through the resistor (Amperes)</li>
+                            <li><strong>R</strong> = Resistance (Ohms, &Omega;)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="diagram-container" style="margin: 2rem 0; text-align: center;">
+                    <img src="images/resistor-voltage-drop.png"
+                        alt="Circuit diagram showing voltage drop across a resistor heating element"
+                        style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid var(--border);">
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;"><em>Figure 1:
+                            Visualizing voltage drop across a load in a simple circuit.</em></p>
+                </div>
+
+                <p>To perform <strong>voltage drop calculations</strong> for a resistor:</p>
+                <ol class="list-warning" style="list-style-type: decimal; margin-left: 1.5rem; margin-bottom: 3rem;">
+                    <li><strong>Measure the Current (I):</strong> Determine how much current is flowing through the
+                        component.</li>
+                    <li><strong>Know the Resistance (R):</strong> Find the resistance value of the resistor.</li>
+                    <li><strong>Multiply:</strong> Multiply the current by the resistance to find the voltage drop.</li>
+                </ol>
+
+                <h3>Scenario 1: A Series Circuit (Most Common)</h3>
+                <p>In a series circuit, components are lined up one after another. The current (<span
+                        class="var">I</span>) is the same through every component, but the voltage splits between them.
+                </p>
+
+                <h4 style="margin-top: 1.5rem; color: var(--text-main);">Step 1: Find the Total Resistance (<span
+                        class="var">R<sub>total</sub></span>)</h4>
+                <p>Add up the values of all resistors in the series circuit.</p>
+                <div class="formula-block">
+                    <div class="math-display">
+                        <div class="equation-row">
+                            <span class="var">R<sub>total</sub></span>
+                            <span class="operator">=</span>
+                            <span class="var">R<sub>1</sub></span>
+                            <span class="operator">+</span>
+                            <span class="var">R<sub>2</sub></span>
+                            <span class="operator">+</span>
+                            <span class="var">R<sub>3</sub></span>
+                            <span class="operator">+</span>
+                            <span>...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 style="margin-top: 1.5rem; color: var(--text-main);">Step 2: Find the Total Current (<span
+                        class="var">I<sub>total</sub></span>)</h4>
+                <p>Divide the source voltage (<span class="var">V<sub>source</sub></span>) by the total resistance.</p>
+                <div class="formula-block">
+                    <div class="math-display">
+                        <div class="equation-row">
+                            <span class="var">I<sub>total</sub></span>
+                            <span class="operator">=</span>
+                            <div class="fraction">
+                                <span class="numerator"><span class="var">V<sub>source</sub></span></span>
+                                <span class="denominator"><span class="var">R<sub>total</sub></span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 style="margin-top: 1.5rem; color: var(--text-main);">Step 3: Calculate the Voltage Drop</h4>
+                <p>Now that you know the current flowing through the circuit (which is the same for all resistors),
+                    apply Ohm's law to the specific resistor you are measuring.</p>
+                <div class="formula-block">
+                    <div class="math-display">
+                        <div class="equation-row">
+                            <span class="var">V<sub>drop</sub></span>
+                            <span class="operator">=</span>
+                            <span class="var">I<sub>total</sub></span>
+                            <span class="operator">&times;</span>
+                            <span class="var">R<sub>specific</sub></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-card" style="margin-top: 2rem; background: #F8FAFC;">
+                    <h4 style="margin-top:0; color: var(--primary);">Example Calculation (Series)</h4>
+                    <p>Imagine a 12V battery connected to two resistors in series: Resistor A
+                        (<strong>100&Omega;</strong>) and Resistor B (<strong>300&Omega;</strong>). You want to find the
+                        voltage drop across Resistor A.</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.5rem;"><strong>1. Find Total Resistance:</strong> 100&Omega; +
+                            300&Omega; = <strong>400&Omega;</strong></li>
+                        <li style="margin-bottom: 0.5rem;"><strong>2. Find Current:</strong> 12V / 400&Omega; =
+                            <strong>0.03A</strong> (30mA)
+                        </li>
+                        <li><strong>3. Find Voltage Drop (Resistor A):</strong> 0.03A &times; 100&Omega; =
+                            <strong>3V</strong>
+                        </li>
+                    </ul>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 1rem;"><em>Note: If you
+                            calculated for Resistor B, it would be 0.03 &times; 300 = 9V. (3V + 9V = 12V, matching the
+                            source).</em></p>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid var(--border); margin: 3rem 0;">
+
+                <h3>Scenario 2: The Voltage Divider Rule (Shortcut)</h3>
+                <p>If you have a series circuit and don't want to calculate the current first, you can use the Voltage
+                    Divider Formula.</p>
+
+                <div class="formula-card">
+                    <div class="formula-body">
+                        <div class="math-display">
+                            <div class="equation-row">
+                                <span class="var">V<sub>drop</sub></span>
+                                <span class="operator">=</span>
+                                <span class="var">V<sub>source</sub></span>
+                                <span class="operator">&times;</span>
+                                <div class="fraction">
+                                    <span class="numerator"><span class="var">R<sub>wanted</sub></span></span>
+                                    <span class="denominator"><span class="var">R<sub>total</sub></span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p><strong>Using the example above:</strong></p>
+                <div class="formula-block">
+                    <div class="math-display">
+                        <div class="equation-row" style="opacity: 1 !important; transform: none !important;">
+                            <span class="var">V<sub>drop</sub></span>
+                            <span class="operator">=</span>
+                            <span>12V</span>
+                            <span class="operator">&times;</span>
+                            <div class="fraction">
+                                <span class="numerator">100</span>
+                                <span class="denominator">100 + 300</span>
+                            </div>
+                            <span class="operator">=</span>
+                            <span>12V</span>
+                            <span class="operator">&times;</span>
+                            <span>0.25</span>
+                            <span class="operator">=</span>
+                            <strong>3V</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid var(--border); margin: 3rem 0;">
+
+                <h3>Scenario 3: A Parallel Circuit</h3>
+                <p>In a simple parallel circuit (where each resistor is connected directly to the power source), the
+                    calculation is much simpler.</p>
+                <div class="feature-card" style="border-left: 4px solid var(--success, #10B981);">
+                    <p style="font-size: 1.1rem; font-weight: 500; color: var(--text-main);">
+                        The voltage drop across a single resistor in parallel is equal to the source voltage.
+                    </p>
+                </div>
+                <p style="margin-top: 1rem;">If you have a 12V battery and three resistors in parallel, the voltage drop
+                    across <strong>each</strong> resistor is 12V. (However, the current splits differently among them).
+                </p>
+            </section>
+
+            <section>
+                <h2>Why is Voltage Drop Important?</h2>
+                <p>Excessive voltage drop can cause a variety of problems in electrical systems:</p>
+                <ul class="list-warning">
+                    <li><strong>Equipment Failure:</strong> Motors may run hot or fail to start. Lights may flicker or
+                        be dim.</li>
+                    <li><strong>Inefficiency:</strong> Energy is lost as heat in the wires, increasing utility bills
+                        without doing useful work.</li>
+                    <li><strong>Fire Hazard:</strong> In extreme cases, the heat generated by resistance can damage
+                        insulation and cause fires.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>NEC Recommendations</h2>
+                <p>The National Electrical Code (NEC) suggests the following limits for efficiency:</p>
+
+                <div class="stat-grid">
+                    <div class="stat-card">
+                        <h3>Branch Circuits</h3>
+                        <div class="stat-pct">3%</div>
+                        <div class="stat-desc">Maximum recommended drop for conductors from the final panelboard to the
+                            outlet/device.</div>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Feeder + Branch</h3>
+                        <div class="stat-pct">5%</div>
+                        <div class="stat-desc">Maximum recommended drop for the combined length of the feeder and branch
+                            circuit.</div>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Voltage Drop Calculator</h3>
+                    <p>Free, professional-grade electrical calculators for electricians, engineers, and DIYers.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="formulas.html">Calculations Explained</a></li>
+                        <li><a href="awg-chart.html">Wire Size Chart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Voltage Drop Calculator. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
